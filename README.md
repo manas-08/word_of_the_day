@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-07
+## 📅 Word of the Day - 2026-12-08
 
-### **default**
+### **ranging**
 - **Meaning**: Definition not found.
 
 ---
