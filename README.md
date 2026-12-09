@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-08
+## 📅 Word of the Day - 2026-12-09
 
-### **ranging**
+### **shy**
 - **Meaning**: Definition not found.
 
 ---
