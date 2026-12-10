@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-09
+## 📅 Word of the Day - 2026-12-10
 
-### **shy**
+### **unfitted**
 - **Meaning**: Definition not found.
 
 ---
