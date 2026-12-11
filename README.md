@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-10
+## 📅 Word of the Day - 2026-12-11
 
-### **unfitted**
+### **trial**
 - **Meaning**: Definition not found.
 
 ---
