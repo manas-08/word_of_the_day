@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-11
+## 📅 Word of the Day - 2026-12-12
 
-### **trial**
+### **crestless**
 - **Meaning**: Definition not found.
 
 ---
