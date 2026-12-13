@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-12
+## 📅 Word of the Day - 2026-12-13
 
-### **crestless**
+### **outsider**
 - **Meaning**: Definition not found.
 
 ---
