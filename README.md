@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-13
+## 📅 Word of the Day - 2026-12-14
 
-### **outsider**
+### **dispersal**
 - **Meaning**: Definition not found.
 
 ---
