@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-14
+## 📅 Word of the Day - 2026-12-15
 
-### **dispersal**
+### **pamphlet**
 - **Meaning**: Definition not found.
 
 ---
