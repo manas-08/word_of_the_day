@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-15
+## 📅 Word of the Day - 2026-12-16
 
-### **pamphlet**
+### **crinkle**
 - **Meaning**: Definition not found.
 
 ---
