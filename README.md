@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-16
+## 📅 Word of the Day - 2026-12-17
 
-### **crinkle**
+### **stung**
 - **Meaning**: Definition not found.
 
 ---
