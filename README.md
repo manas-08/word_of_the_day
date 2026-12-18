@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-17
+## 📅 Word of the Day - 2026-12-18
 
-### **stung**
+### **situation**
 - **Meaning**: Definition not found.
 
 ---
