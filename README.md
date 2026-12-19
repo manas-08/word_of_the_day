@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-18
+## 📅 Word of the Day - 2026-12-19
 
-### **situation**
+### **viselike**
 - **Meaning**: Definition not found.
 
 ---
