@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-19
+## 📅 Word of the Day - 2026-12-20
 
-### **viselike**
+### **unvocal**
 - **Meaning**: Definition not found.
 
 ---
