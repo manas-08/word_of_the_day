@@ -1,6 +1,6 @@
-## 📅 Word of the Day - 2026-12-20
+## 📅 Word of the Day - 2026-12-21
 
-### **unvocal**
+### **shelter**
 - **Meaning**: Definition not found.
 
 ---
