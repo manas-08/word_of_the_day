@@ -1,4 +1,4 @@
-## 📅 Word of the Day - 2026-12-23
+## 📅 Word of the Day - 2026-12-24
 
 ### **default**
 - **Meaning**: Definition not found.
